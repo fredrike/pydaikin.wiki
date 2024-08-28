@@ -53,14 +53,14 @@ System information
 5. This is the magics: 
   * Type `login`
   * Enter configured username and password (`home` / `swaddling-spooky-princess`)
-  * Run `pip install` like this:
+  * Run `pip install` like this (change `master` to the right branch eg. `skyfi-pass`:
   ```sh
   docker exec -it homeassistant pip install git+https://github.com/fredrike/pydaikin.git@master
   ```
 
 ***
 
-The whole process should look something like this:
+The whole process could look something like this:
 ```
 
        ▄██▄           _   _                                    
