@@ -55,7 +55,7 @@ System information
   * Enter configured username and password (`home` / `swaddling-spooky-princess`)
   * Run `pip install` like this (change `master` to the right branch eg. `skyfi-pass`:
   ```sh
-  docker exec -it homeassistant pip install git+https://github.com/fredrike/pydaikin.git@master
+  docker exec -it homeassistant pip install --force --no-deps git+https://github.com/fredrike/pydaikin.git@master
   ```
 
 ***
@@ -130,10 +130,6 @@ System information
 ```
 
 ```
-~ # docker exec -it homeassistant pip install --upgrade --no-deps pydaikin
-Looking in indexes: https://pypi.org/simple, https://wheels.home-assistant.io/musllinux-index/
-Requirement already satisfied: pydaikin in /usr/local/lib/python3.12/site-packages (2.13.4)
-WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
 ~ # docker exec -it homeassistant pip install --no-deps --force git+https://github.com/fredrike/pydaikin.git@master
 Looking in indexes: https://pypi.org/simple, https://wheels.home-assistant.io/musllinux-index/
 Collecting git+https://github.com/fredrike/pydaikin.git@master
